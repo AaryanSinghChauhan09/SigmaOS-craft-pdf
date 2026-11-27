@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-craft-pdf"
+version = "0.1.0"
+category = "craft"
+description = "Craft PDF authoring and inspection studio for SigmaOS"
