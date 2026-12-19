@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-pdf-maintenance
-description: Maintain SigmaOS-craft-pdf (system): Craft PDF authoring and inspection studio for SigmaOS
+description: "Maintain SigmaOS-craft-pdf (system): Craft PDF authoring and inspection studio for SigmaOS"
 ---
 
 # SigmaOS-craft-pdf Maintenance & Parity Skill
