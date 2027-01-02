@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [craft-pdf_Wiki](craft-pdf_Wiki.md) — SigmaOS-craft-pdf Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-craft-pdf — Development Plan
 
 ## Fleet
 
